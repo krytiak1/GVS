@@ -1,0 +1,10 @@
+<<<<<<< HEAD
+build/
+.vscode/
+*.exe
+*.obj
+*.lib
+*.exp
+*.pdb
+=======
+
