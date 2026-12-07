@@ -1,0 +1,7 @@
+build/
+results/
+graphs/
+.vs/
+.vscode/
+*.user
+*.suo
